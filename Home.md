@@ -23,3 +23,5 @@ He likes bbt
 Practicing python is enjoyable:)
 
 #License
+
+Programs under this factory are licensed to the [MIT](https://github.com/littlecodersh/EasierLife/blob/master/LICENSE.md)
